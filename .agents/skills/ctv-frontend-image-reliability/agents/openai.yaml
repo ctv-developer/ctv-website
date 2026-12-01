@@ -1,0 +1,4 @@
+interface:
+  display_name: "CTV Frontend Image Reliability"
+  short_description: "Prevent uploaded-image 404s in CTV frontend"
+  default_prompt: "Use $ctv-frontend-image-reliability to diagnose and fix uploaded-image 404s in this frontend."
