@@ -4,14 +4,14 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 
 const slides = [
-  // {
-  //   desktop: "/bannernew.png",      
-  //   mobile: "/mobile.png",  
-  // },
-    {
-    desktop: "/banner-aniversary.png",      
-    mobile: "/banner-ani-mobile.png",  
+  {
+    desktop: "/bannernew.png",      
+    mobile: "/mobile.png",  
   },
+  //   {
+  //   desktop: "/banner-aniversary.png",      
+  //   mobile: "/banner-ani-mobile.png",  
+  // },
   // {
   //   desktop: "/ctv1.jpg",
   //   mobile: "/ctv1-mobile.jpg",
